@@ -1,16 +1,30 @@
-## Hi there 👋
+## Romain Langlois
 
-<!--
-**romainlng/romainlng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student at **École des Ponts (ENPC)**, after PT* preparatory classes (ranked 34th of 2,334 in the Banque PT entrance exam).
 
-Here are some ideas to get you started:
+I see AI as a tool for engineering: design, simulation, structures. I learn by building, from mechanical parts to self-supervised models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Looking for a full-time engineering internship from April to August 2027, ideally abroad.**
+
+### Projects
+
+| Project | What it is | Tools |
+| --- | --- | --- |
+| [From Perceptrons to JEPA](https://github.com/romainlng/SNU-Internship) | Self-supervised learning re-implemented from scratch: SimCLR, Vision Transformer, I-JEPA and a simplified video V-JEPA. Internship at the Deep Learning Lab of Seoul National University, 2026. | PyTorch |
+| Laboratoire Navier research project | Numerical modelling of potassium-ion diffusion in swelling clays, compared with experimental behaviour. École des Ponts, 2026. | Python |
+| TIPE | Mechanical design in FreeCAD and prototyping with 3D printing. PT* preparatory classes, 2024–2025. | FreeCAD, 3D printing |
+
+### Skills
+
+- **Programming and scientific computing:** Python, C++, SQL, Git
+- **AI and data:** PyTorch, scikit-learn, self-supervised learning, Vision Transformers
+- **Mechanical design:** SolidWorks, FreeCAD, 3D printing
+- **Automation:** n8n, API integration
+
+### Languages
+
+French (native) · English (B2) · Spanish and Japanese (basics)
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/romainlanglois24)

@@ -1,6 +1,6 @@
 ## Romain Langlois
 
-Engineering student at **École des Ponts (ENPC)**, after PT* preparatory classes (ranked 34th of 2,334 in the Banque PT entrance exam).
+Engineering student at **École des Ponts (ENPC)**, after PT* preparatory classes.
 
 I see AI as a tool for engineering: design, simulation, structures. I learn by building, from mechanical parts to self-supervised models.
 
